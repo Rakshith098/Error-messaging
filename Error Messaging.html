@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Messaging</title>
+</head>
+<body>
+    <h2>Error Messaging</h2>
+    <p id="a"></p>
+    <p id="f"></p>
+    <script>
+        try{
+            let result = x + 5;
+        }
+
+        catch(error){document.getElementById("a").innerHTML = error.message;}
+
+        try {
+                let a = b + 1;  // b is not defined
+            } catch (e) {
+                document.getElementById("f").innerHTML = e.message;
+            }
+
+    </script>
+</body>
+</html>
